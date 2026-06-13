@@ -1,0 +1,1 @@
+export default {content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'], theme: {extend: {colors: {'neural-dark': '#0a0e27', 'neural-darker': '#050812', 'cyber-cyan': '#00d4ff', 'cyber-blue': '#0099ff', 'cyber-green': '#00ff88', 'cyber-red': '#ff3333'}}}}
