@@ -10,11 +10,11 @@
 ## Commands
 
 ```
-scan network
-inspect node 2
+scan_network
+inspect_node 2
 cast truth_vision
-request aria guidance
-status report
-trace corruption
-analyze logs
+request_aria_guidance
+status_report
+trace_corruption
+analyze_logs
 ```
